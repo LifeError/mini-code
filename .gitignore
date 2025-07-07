@@ -1,0 +1,41 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyc
+*.so
+
+# ── Virtual environment ──
+.venv/
+venv/
+env/
+
+# ── IDE & editor ──
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Secrets & environment ──
+.env
+*.env
+config.yaml
+
+# ── Runtime artifacts ──
+.tasks/
+.worktrees/
+.mailboxes/
+.transcripts/
+.task_outputs/
+.memory/
+.scheduled_tasks.json
+.skills/
+
+# ── Debug / scratch files ──
+error
+debug.log
+error_messages.json
+
+# ── OS ──
+.DS_Store
+Thumbs.db
